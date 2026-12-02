@@ -1210,9 +1210,9 @@
           "total_points": 804,
           "rank": 8609590,
           "rank_sort": 9281314,
-          "overall_rank": 47410,
+          "overall_rank": 51628,
           "percentile_rank": 80,
-          "overall_rank_percentage": "0.4",
+          "overall_rank_percentage": "0.5",
           "bank": 71,
           "value": 1040,
           "event_transfers": 1,
@@ -8167,5 +8167,5 @@
       ]
     }
   },
-  "last_updated": "2026-12-02T06:19:01.289991+00:00"
+  "last_updated": "2026-12-02T08:39:39.590538+00:00"
 }
