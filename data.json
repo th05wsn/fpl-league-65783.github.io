@@ -13,8 +13,8 @@
         "entry": 3224156,
         "entry_name": "Onana HeyHey Goodbye",
         "player_name": "Mark Frazer",
-        "event_total": 74,
-        "total": 1044,
+        "event_total": 75,
+        "total": 1045,
         "gw_history": [
           58,
           161,
@@ -41,8 +41,8 @@
         "entry": 322147,
         "entry_name": "McGinn & Tonic",
         "player_name": "Ryan Critchley",
-        "event_total": 51,
-        "total": 1011,
+        "event_total": 52,
+        "total": 1012,
         "gw_history": [
           69,
           175,
@@ -69,8 +69,8 @@
         "entry": 197144,
         "entry_name": "Awoniyi Be Adored",
         "player_name": "Jack Howkins",
-        "event_total": 68,
-        "total": 1011,
+        "event_total": 69,
+        "total": 1012,
         "gw_history": [
           69,
           183,
@@ -97,8 +97,8 @@
         "entry": 350205,
         "entry_name": "Knackered Knees Utd",
         "player_name": "Martin Cooper",
-        "event_total": 55,
-        "total": 998,
+        "event_total": 56,
+        "total": 999,
         "gw_history": [
           43,
           138,
@@ -125,8 +125,8 @@
         "entry": 2540304,
         "entry_name": "Maine Road Legends",
         "player_name": "Jon Hives",
-        "event_total": 47,
-        "total": 985,
+        "event_total": 48,
+        "total": 986,
         "gw_history": [
           40,
           175,
@@ -153,8 +153,8 @@
         "entry": 2578761,
         "entry_name": "Stachs of Gold",
         "player_name": "James Perfect",
-        "event_total": 59,
-        "total": 983,
+        "event_total": 60,
+        "total": 984,
         "gw_history": [
           77,
           184,
@@ -181,8 +181,8 @@
         "entry": 3182697,
         "entry_name": "Hoquenhiem",
         "player_name": "Lawrence Hoque",
-        "event_total": 57,
-        "total": 976,
+        "event_total": 58,
+        "total": 977,
         "gw_history": [
           73,
           154,
@@ -265,8 +265,8 @@
         "entry": 1894739,
         "entry_name": "meh",
         "player_name": "Simon Molinero",
-        "event_total": 58,
-        "total": 931,
+        "event_total": 59,
+        "total": 932,
         "gw_history": [
           66,
           146,
@@ -293,8 +293,8 @@
         "entry": 5328351,
         "entry_name": "Hotel? Thiago",
         "player_name": "James Sinfield",
-        "event_total": 39,
-        "total": 928,
+        "event_total": 40,
+        "total": 929,
         "gw_history": [
           52,
           145,
@@ -321,8 +321,8 @@
         "entry": 4279819,
         "entry_name": "Mixed Bag",
         "player_name": "Andy Trotter",
-        "event_total": 38,
-        "total": 916,
+        "event_total": 41,
+        "total": 919,
         "gw_history": [
           55,
           160,
@@ -349,8 +349,8 @@
         "entry": 778821,
         "entry_name": "Autumn all stars",
         "player_name": "Karen Williams",
-        "event_total": 32,
-        "total": 916,
+        "event_total": 35,
+        "total": 919,
         "gw_history": [
           54,
           129,
@@ -401,6 +401,34 @@
       {
         "id": null,
         "rank": 15,
+        "last_rank": 16,
+        "entry": 1318685,
+        "entry_name": "Shirley Pensioners",
+        "player_name": "Tony Shirley",
+        "event_total": 66,
+        "total": 907,
+        "gw_history": [
+          51,
+          134,
+          197,
+          240,
+          288,
+          346,
+          403,
+          452,
+          511,
+          569,
+          614,
+          657,
+          702,
+          761,
+          841,
+          892
+        ]
+      },
+      {
+        "id": null,
+        "rank": 16,
         "last_rank": 14,
         "entry": 536521,
         "entry_name": "Burtoon Toon",
@@ -428,7 +456,7 @@
       },
       {
         "id": null,
-        "rank": 16,
+        "rank": 17,
         "last_rank": 17,
         "entry": 4141690,
         "entry_name": "tanaka chance on me",
@@ -456,13 +484,13 @@
       },
       {
         "id": null,
-        "rank": 17,
+        "rank": 18,
         "last_rank": 20,
         "entry": 4577825,
         "entry_name": "Saka Spuds",
         "player_name": "Neil Brennan",
-        "event_total": 74,
-        "total": 895,
+        "event_total": 75,
+        "total": 896,
         "gw_history": [
           72,
           159,
@@ -484,41 +512,13 @@
       },
       {
         "id": null,
-        "rank": 18,
-        "last_rank": 16,
-        "entry": 1318685,
-        "entry_name": "Shirley Pensioners",
-        "player_name": "Tony Shirley",
-        "event_total": 54,
-        "total": 895,
-        "gw_history": [
-          51,
-          134,
-          197,
-          240,
-          288,
-          346,
-          403,
-          452,
-          511,
-          569,
-          614,
-          657,
-          702,
-          761,
-          841,
-          892
-        ]
-      },
-      {
-        "id": null,
         "rank": 19,
         "last_rank": 18,
         "entry": 7236344,
         "entry_name": "Goals pay the Rent",
         "player_name": "Lee Metcalfe",
-        "event_total": 37,
-        "total": 873,
+        "event_total": 45,
+        "total": 881,
         "gw_history": [
           43,
           111,
@@ -545,8 +545,8 @@
         "entry": 2704184,
         "entry_name": "Benchwarmers",
         "player_name": "Michael Baillie",
-        "event_total": 41,
-        "total": 871,
+        "event_total": 42,
+        "total": 872,
         "gw_history": [
           44,
           116,
@@ -685,8 +685,8 @@
         "entry": 7323730,
         "entry_name": "AC Cabbage",
         "player_name": "Mark Astle",
-        "event_total": 34,
-        "total": 819,
+        "event_total": 43,
+        "total": 828,
         "gw_history": [
           73,
           155,
@@ -713,8 +713,8 @@
         "entry": 430915,
         "entry_name": "#Forever20",
         "player_name": "Craig Sess",
-        "event_total": 44,
-        "total": 807,
+        "event_total": 45,
+        "total": 808,
         "gw_history": [
           41,
           168,
@@ -769,8 +769,8 @@
         "entry": 8447798,
         "entry_name": "Konartist United",
         "player_name": "Konark Jain",
-        "event_total": 10,
-        "total": 762,
+        "event_total": 9,
+        "total": 761,
         "gw_history": [
           73,
           151,
@@ -834,16 +834,16 @@
       "points": 15
     },
     {
+      "name": "Osorio",
+      "position": "MID",
+      "team": "CRY",
+      "points": 13
+    },
+    {
       "name": "Haaland",
       "position": "FWD",
       "team": "MCI",
       "points": 13
-    },
-    {
-      "name": "James",
-      "position": "MID",
-      "team": "LEE",
-      "points": 11
     }
   ],
   "fixtures": [
@@ -914,7 +914,7 @@
       "home_team_code": "BHA",
       "away_team": "Ipswich Town",
       "away_team_code": "IPS",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "finished": false,
       "kickoff_time": "2026-12-20T14:00:00Z"
@@ -926,7 +926,7 @@
       "home_team_code": "NFO",
       "away_team": "Everton",
       "away_team_code": "EVE",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "finished": false,
       "kickoff_time": "2026-12-20T14:00:00Z"
@@ -939,7 +939,7 @@
       "away_team": "Crystal Palace",
       "away_team_code": "CRY",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 2,
       "finished": false,
       "kickoff_time": "2026-12-20T14:00:00Z"
     },
@@ -974,8 +974,8 @@
       "entry_name": "Onana HeyHey Goodbye",
       "player_name": "Mark Frazer",
       "overall_rank": 1,
-      "total_points": 1044,
-      "gw_points": 74,
+      "total_points": 1045,
+      "gw_points": 75,
       "past_seasons": [
         {
           "season_name": "2006/07",
@@ -1363,8 +1363,8 @@
       "entry_name": "McGinn & Tonic",
       "player_name": "Ryan Critchley",
       "overall_rank": 2,
-      "total_points": 1011,
-      "gw_points": 51,
+      "total_points": 1012,
+      "gw_points": 52,
       "past_seasons": [
         {
           "season_name": "2019/20",
@@ -1667,8 +1667,8 @@
       "entry_name": "Awoniyi Be Adored",
       "player_name": "Jack Howkins",
       "overall_rank": 3,
-      "total_points": 1011,
-      "gw_points": 68,
+      "total_points": 1012,
+      "gw_points": 69,
       "past_seasons": [
         {
           "season_name": "2020/21",
@@ -1972,8 +1972,8 @@
       "entry_name": "Knackered Knees Utd",
       "player_name": "Martin Cooper",
       "overall_rank": 4,
-      "total_points": 998,
-      "gw_points": 55,
+      "total_points": 999,
+      "gw_points": 56,
       "past_seasons": [
         {
           "season_name": "2023/24",
@@ -2259,8 +2259,8 @@
       "entry_name": "Maine Road Legends",
       "player_name": "Jon Hives",
       "overall_rank": 5,
-      "total_points": 985,
-      "gw_points": 47,
+      "total_points": 986,
+      "gw_points": 48,
       "past_seasons": [
         {
           "season_name": "2023/24",
@@ -2541,8 +2541,8 @@
       "entry_name": "Stachs of Gold",
       "player_name": "James Perfect",
       "overall_rank": 6,
-      "total_points": 983,
-      "gw_points": 59,
+      "total_points": 984,
+      "gw_points": 60,
       "past_seasons": [
         {
           "season_name": "2011/12",
@@ -2888,8 +2888,8 @@
       "entry_name": "Hoquenhiem",
       "player_name": "Lawrence Hoque",
       "overall_rank": 7,
-      "total_points": 976,
-      "gw_points": 57,
+      "total_points": 977,
+      "gw_points": 58,
       "past_seasons": [
         {
           "season_name": "2020/21",
@@ -3761,8 +3761,8 @@
       "entry_name": "meh",
       "player_name": "Simon Molinero",
       "overall_rank": 10,
-      "total_points": 931,
-      "gw_points": 58,
+      "total_points": 932,
+      "gw_points": 59,
       "past_seasons": [
         {
           "season_name": "2007/08",
@@ -4131,8 +4131,8 @@
       "entry_name": "Hotel? Thiago",
       "player_name": "James Sinfield",
       "overall_rank": 11,
-      "total_points": 928,
-      "gw_points": 39,
+      "total_points": 929,
+      "gw_points": 40,
       "past_seasons": [
         {
           "season_name": "2019/20",
@@ -4430,8 +4430,8 @@
       "entry_name": "Mixed Bag",
       "player_name": "Andy Trotter",
       "overall_rank": 12,
-      "total_points": 916,
-      "gw_points": 38,
+      "total_points": 919,
+      "gw_points": 41,
       "past_seasons": [
         {
           "season_name": "2023/24",
@@ -4712,8 +4712,8 @@
       "entry_name": "Autumn all stars",
       "player_name": "Karen Williams",
       "overall_rank": 13,
-      "total_points": 916,
-      "gw_points": 32,
+      "total_points": 919,
+      "gw_points": 35,
       "past_seasons": [
         {
           "season_name": "2023/24",
@@ -5287,11 +5287,303 @@
         }
       ]
     },
+    "1318685": {
+      "entry_id": 1318685,
+      "entry_name": "Shirley Pensioners",
+      "player_name": "Tony Shirley",
+      "overall_rank": 15,
+      "total_points": 907,
+      "gw_points": 66,
+      "past_seasons": [
+        {
+          "season_name": "2023/24",
+          "total_points": 2087,
+          "rank": 3700241,
+          "rank_percentage": "34"
+        },
+        {
+          "season_name": "2024/25",
+          "total_points": 2232,
+          "rank": 2396259,
+          "rank_percentage": "21"
+        },
+        {
+          "season_name": "2025/26",
+          "total_points": 2003,
+          "rank": 3996916,
+          "rank_percentage": "31"
+        }
+      ],
+      "chips_used": [
+        {
+          "name": "wildcard",
+          "time": "2026-09-25T07:59:21.984564Z",
+          "event": 6
+        },
+        {
+          "name": "bboost",
+          "time": "2026-11-20T11:26:27.827267Z",
+          "event": 11
+        },
+        {
+          "name": "freehit",
+          "time": "2026-12-03T18:41:36.855874Z",
+          "event": 14
+        },
+        {
+          "name": "3xc",
+          "time": "2026-12-11T14:33:20.694993Z",
+          "event": 15
+        }
+      ],
+      "history": [
+        {
+          "event": 1,
+          "points": 51,
+          "total_points": 51,
+          "rank": 4087192,
+          "rank_sort": 4129796,
+          "overall_rank": 4087187,
+          "percentile_rank": 50,
+          "overall_rank_percentage": "46",
+          "bank": 5,
+          "value": 1000,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 2
+        },
+        {
+          "event": 2,
+          "points": 83,
+          "total_points": 134,
+          "rank": 4429566,
+          "rank_sort": 4438670,
+          "overall_rank": 4117061,
+          "percentile_rank": 45,
+          "overall_rank_percentage": "42",
+          "bank": 5,
+          "value": 1003,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 13
+        },
+        {
+          "event": 3,
+          "points": 63,
+          "total_points": 197,
+          "rank": 1553742,
+          "rank_sort": 1561833,
+          "overall_rank": 2700348,
+          "percentile_rank": 15,
+          "overall_rank_percentage": "26",
+          "bank": 0,
+          "value": 1003,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 10
+        },
+        {
+          "event": 4,
+          "points": 43,
+          "total_points": 240,
+          "rank": 10211065,
+          "rank_sort": 10213670,
+          "overall_rank": 5640160,
+          "percentile_rank": 100,
+          "overall_rank_percentage": "53",
+          "bank": 0,
+          "value": 1000,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 5
+        },
+        {
+          "event": 5,
+          "points": 48,
+          "total_points": 288,
+          "rank": 5389514,
+          "rank_sort": 5397497,
+          "overall_rank": 5586615,
+          "percentile_rank": 50,
+          "overall_rank_percentage": "52",
+          "bank": 15,
+          "value": 1004,
+          "event_transfers": 2,
+          "event_transfers_cost": 0,
+          "points_on_bench": 19
+        },
+        {
+          "event": 6,
+          "points": 58,
+          "total_points": 346,
+          "rank": 5455737,
+          "rank_sort": 5473390,
+          "overall_rank": 5457445,
+          "percentile_rank": 50,
+          "overall_rank_percentage": "50",
+          "bank": 13,
+          "value": 1003,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 6
+        },
+        {
+          "event": 7,
+          "points": 61,
+          "total_points": 403,
+          "rank": 5410348,
+          "rank_sort": 5416850,
+          "overall_rank": 5551727,
+          "percentile_rank": 50,
+          "overall_rank_percentage": "50",
+          "bank": 32,
+          "value": 1008,
+          "event_transfers": 2,
+          "event_transfers_cost": 4,
+          "points_on_bench": 10
+        },
+        {
+          "event": 8,
+          "points": 49,
+          "total_points": 452,
+          "rank": 4157475,
+          "rank_sort": 4172428,
+          "overall_rank": 5332765,
+          "percentile_rank": 40,
+          "overall_rank_percentage": "48",
+          "bank": 52,
+          "value": 1012,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 26
+        },
+        {
+          "event": 9,
+          "points": 59,
+          "total_points": 511,
+          "rank": 1901669,
+          "rank_sort": 1910629,
+          "overall_rank": 4574592,
+          "percentile_rank": 20,
+          "overall_rank_percentage": "41",
+          "bank": 52,
+          "value": 1017,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 17
+        },
+        {
+          "event": 10,
+          "points": 58,
+          "total_points": 569,
+          "rank": 4762348,
+          "rank_sort": 4769244,
+          "overall_rank": 4456401,
+          "percentile_rank": 45,
+          "overall_rank_percentage": "40",
+          "bank": 36,
+          "value": 1018,
+          "event_transfers": 2,
+          "event_transfers_cost": 0,
+          "points_on_bench": 18
+        },
+        {
+          "event": 11,
+          "points": 45,
+          "total_points": 614,
+          "rank": 1634262,
+          "rank_sort": 1643675,
+          "overall_rank": 3956014,
+          "percentile_rank": 15,
+          "overall_rank_percentage": "35",
+          "bank": 3,
+          "value": 1019,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
+        },
+        {
+          "event": 12,
+          "points": 43,
+          "total_points": 657,
+          "rank": 7153940,
+          "rank_sort": 7165156,
+          "overall_rank": 4209619,
+          "percentile_rank": 65,
+          "overall_rank_percentage": "37",
+          "bank": 6,
+          "value": 1022,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 17
+        },
+        {
+          "event": 13,
+          "points": 45,
+          "total_points": 702,
+          "rank": 4882180,
+          "rank_sort": 4911750,
+          "overall_rank": 4220289,
+          "percentile_rank": 45,
+          "overall_rank_percentage": "37",
+          "bank": 6,
+          "value": 1023,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 13
+        },
+        {
+          "event": 14,
+          "points": 59,
+          "total_points": 761,
+          "rank": 2002227,
+          "rank_sort": 2013222,
+          "overall_rank": 3676534,
+          "percentile_rank": 20,
+          "overall_rank_percentage": "32",
+          "bank": 6,
+          "value": 1022,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 12
+        },
+        {
+          "event": 15,
+          "points": 80,
+          "total_points": 841,
+          "rank": 793219,
+          "rank_sort": 802080,
+          "overall_rank": 2816112,
+          "percentile_rank": 10,
+          "overall_rank_percentage": "25",
+          "bank": 6,
+          "value": 1022,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 24
+        },
+        {
+          "event": 16,
+          "points": 51,
+          "total_points": 892,
+          "rank": 2710690,
+          "rank_sort": 2712319,
+          "overall_rank": 2617893,
+          "percentile_rank": 25,
+          "overall_rank_percentage": "23",
+          "bank": 10,
+          "value": 1023,
+          "event_transfers": 3,
+          "event_transfers_cost": 0,
+          "points_on_bench": 13
+        }
+      ]
+    },
     "536521": {
       "entry_id": 536521,
       "entry_name": "Burtoon Toon",
       "player_name": "Dave Burton",
-      "overall_rank": 15,
+      "overall_rank": 16,
       "total_points": 906,
       "gw_points": 39,
       "past_seasons": [
@@ -5602,7 +5894,7 @@
       "entry_id": 4141690,
       "entry_name": "tanaka chance on me",
       "player_name": "Theo Wilson",
-      "overall_rank": 16,
+      "overall_rank": 17,
       "total_points": 900,
       "gw_points": 63,
       "past_seasons": [
@@ -5879,9 +6171,9 @@
       "entry_id": 4577825,
       "entry_name": "Saka Spuds",
       "player_name": "Neil Brennan",
-      "overall_rank": 17,
-      "total_points": 895,
-      "gw_points": 74,
+      "overall_rank": 18,
+      "total_points": 896,
+      "gw_points": 75,
       "past_seasons": [
         {
           "season_name": "2023/24",
@@ -6152,305 +6444,13 @@
         }
       ]
     },
-    "1318685": {
-      "entry_id": 1318685,
-      "entry_name": "Shirley Pensioners",
-      "player_name": "Tony Shirley",
-      "overall_rank": 18,
-      "total_points": 895,
-      "gw_points": 54,
-      "past_seasons": [
-        {
-          "season_name": "2023/24",
-          "total_points": 2087,
-          "rank": 3700241,
-          "rank_percentage": "34"
-        },
-        {
-          "season_name": "2024/25",
-          "total_points": 2232,
-          "rank": 2396259,
-          "rank_percentage": "21"
-        },
-        {
-          "season_name": "2025/26",
-          "total_points": 2003,
-          "rank": 3996916,
-          "rank_percentage": "31"
-        }
-      ],
-      "chips_used": [
-        {
-          "name": "wildcard",
-          "time": "2026-09-25T07:59:21.984564Z",
-          "event": 6
-        },
-        {
-          "name": "bboost",
-          "time": "2026-11-20T11:26:27.827267Z",
-          "event": 11
-        },
-        {
-          "name": "freehit",
-          "time": "2026-12-03T18:41:36.855874Z",
-          "event": 14
-        },
-        {
-          "name": "3xc",
-          "time": "2026-12-11T14:33:20.694993Z",
-          "event": 15
-        }
-      ],
-      "history": [
-        {
-          "event": 1,
-          "points": 51,
-          "total_points": 51,
-          "rank": 4087192,
-          "rank_sort": 4129796,
-          "overall_rank": 4087187,
-          "percentile_rank": 50,
-          "overall_rank_percentage": "46",
-          "bank": 5,
-          "value": 1000,
-          "event_transfers": 0,
-          "event_transfers_cost": 0,
-          "points_on_bench": 2
-        },
-        {
-          "event": 2,
-          "points": 83,
-          "total_points": 134,
-          "rank": 4429566,
-          "rank_sort": 4438670,
-          "overall_rank": 4117061,
-          "percentile_rank": 45,
-          "overall_rank_percentage": "42",
-          "bank": 5,
-          "value": 1003,
-          "event_transfers": 1,
-          "event_transfers_cost": 0,
-          "points_on_bench": 13
-        },
-        {
-          "event": 3,
-          "points": 63,
-          "total_points": 197,
-          "rank": 1553742,
-          "rank_sort": 1561833,
-          "overall_rank": 2700348,
-          "percentile_rank": 15,
-          "overall_rank_percentage": "26",
-          "bank": 0,
-          "value": 1003,
-          "event_transfers": 1,
-          "event_transfers_cost": 0,
-          "points_on_bench": 10
-        },
-        {
-          "event": 4,
-          "points": 43,
-          "total_points": 240,
-          "rank": 10211065,
-          "rank_sort": 10213670,
-          "overall_rank": 5640160,
-          "percentile_rank": 100,
-          "overall_rank_percentage": "53",
-          "bank": 0,
-          "value": 1000,
-          "event_transfers": 0,
-          "event_transfers_cost": 0,
-          "points_on_bench": 5
-        },
-        {
-          "event": 5,
-          "points": 48,
-          "total_points": 288,
-          "rank": 5389514,
-          "rank_sort": 5397497,
-          "overall_rank": 5586615,
-          "percentile_rank": 50,
-          "overall_rank_percentage": "52",
-          "bank": 15,
-          "value": 1004,
-          "event_transfers": 2,
-          "event_transfers_cost": 0,
-          "points_on_bench": 19
-        },
-        {
-          "event": 6,
-          "points": 58,
-          "total_points": 346,
-          "rank": 5455737,
-          "rank_sort": 5473390,
-          "overall_rank": 5457445,
-          "percentile_rank": 50,
-          "overall_rank_percentage": "50",
-          "bank": 13,
-          "value": 1003,
-          "event_transfers": 0,
-          "event_transfers_cost": 0,
-          "points_on_bench": 6
-        },
-        {
-          "event": 7,
-          "points": 61,
-          "total_points": 403,
-          "rank": 5410348,
-          "rank_sort": 5416850,
-          "overall_rank": 5551727,
-          "percentile_rank": 50,
-          "overall_rank_percentage": "50",
-          "bank": 32,
-          "value": 1008,
-          "event_transfers": 2,
-          "event_transfers_cost": 4,
-          "points_on_bench": 10
-        },
-        {
-          "event": 8,
-          "points": 49,
-          "total_points": 452,
-          "rank": 4157475,
-          "rank_sort": 4172428,
-          "overall_rank": 5332765,
-          "percentile_rank": 40,
-          "overall_rank_percentage": "48",
-          "bank": 52,
-          "value": 1012,
-          "event_transfers": 1,
-          "event_transfers_cost": 0,
-          "points_on_bench": 26
-        },
-        {
-          "event": 9,
-          "points": 59,
-          "total_points": 511,
-          "rank": 1901669,
-          "rank_sort": 1910629,
-          "overall_rank": 4574592,
-          "percentile_rank": 20,
-          "overall_rank_percentage": "41",
-          "bank": 52,
-          "value": 1017,
-          "event_transfers": 0,
-          "event_transfers_cost": 0,
-          "points_on_bench": 17
-        },
-        {
-          "event": 10,
-          "points": 58,
-          "total_points": 569,
-          "rank": 4762348,
-          "rank_sort": 4769244,
-          "overall_rank": 4456401,
-          "percentile_rank": 45,
-          "overall_rank_percentage": "40",
-          "bank": 36,
-          "value": 1018,
-          "event_transfers": 2,
-          "event_transfers_cost": 0,
-          "points_on_bench": 18
-        },
-        {
-          "event": 11,
-          "points": 45,
-          "total_points": 614,
-          "rank": 1634262,
-          "rank_sort": 1643675,
-          "overall_rank": 3956014,
-          "percentile_rank": 15,
-          "overall_rank_percentage": "35",
-          "bank": 3,
-          "value": 1019,
-          "event_transfers": 1,
-          "event_transfers_cost": 0,
-          "points_on_bench": 0
-        },
-        {
-          "event": 12,
-          "points": 43,
-          "total_points": 657,
-          "rank": 7153940,
-          "rank_sort": 7165156,
-          "overall_rank": 4209619,
-          "percentile_rank": 65,
-          "overall_rank_percentage": "37",
-          "bank": 6,
-          "value": 1022,
-          "event_transfers": 1,
-          "event_transfers_cost": 0,
-          "points_on_bench": 17
-        },
-        {
-          "event": 13,
-          "points": 45,
-          "total_points": 702,
-          "rank": 4882180,
-          "rank_sort": 4911750,
-          "overall_rank": 4220289,
-          "percentile_rank": 45,
-          "overall_rank_percentage": "37",
-          "bank": 6,
-          "value": 1023,
-          "event_transfers": 0,
-          "event_transfers_cost": 0,
-          "points_on_bench": 13
-        },
-        {
-          "event": 14,
-          "points": 59,
-          "total_points": 761,
-          "rank": 2002227,
-          "rank_sort": 2013222,
-          "overall_rank": 3676534,
-          "percentile_rank": 20,
-          "overall_rank_percentage": "32",
-          "bank": 6,
-          "value": 1022,
-          "event_transfers": 0,
-          "event_transfers_cost": 0,
-          "points_on_bench": 12
-        },
-        {
-          "event": 15,
-          "points": 80,
-          "total_points": 841,
-          "rank": 793219,
-          "rank_sort": 802080,
-          "overall_rank": 2816112,
-          "percentile_rank": 10,
-          "overall_rank_percentage": "25",
-          "bank": 6,
-          "value": 1022,
-          "event_transfers": 0,
-          "event_transfers_cost": 0,
-          "points_on_bench": 24
-        },
-        {
-          "event": 16,
-          "points": 51,
-          "total_points": 892,
-          "rank": 2710690,
-          "rank_sort": 2712319,
-          "overall_rank": 2617893,
-          "percentile_rank": 25,
-          "overall_rank_percentage": "23",
-          "bank": 10,
-          "value": 1023,
-          "event_transfers": 3,
-          "event_transfers_cost": 0,
-          "points_on_bench": 13
-        }
-      ]
-    },
     "7236344": {
       "entry_id": 7236344,
       "entry_name": "Goals pay the Rent",
       "player_name": "Lee Metcalfe",
       "overall_rank": 19,
-      "total_points": 873,
-      "gw_points": 37,
+      "total_points": 881,
+      "gw_points": 45,
       "past_seasons": [
         {
           "season_name": "2023/24",
@@ -6720,8 +6720,8 @@
       "entry_name": "Benchwarmers",
       "player_name": "Michael Baillie",
       "overall_rank": 20,
-      "total_points": 871,
-      "gw_points": 41,
+      "total_points": 872,
+      "gw_points": 42,
       "past_seasons": [
         {
           "season_name": "2012/13",
@@ -8228,8 +8228,8 @@
       "entry_name": "AC Cabbage",
       "player_name": "Mark Astle",
       "overall_rank": 25,
-      "total_points": 819,
-      "gw_points": 34,
+      "total_points": 828,
+      "gw_points": 43,
       "past_seasons": [
         {
           "season_name": "2023/24",
@@ -8505,8 +8505,8 @@
       "entry_name": "#Forever20",
       "player_name": "Craig Sess",
       "overall_rank": 26,
-      "total_points": 807,
-      "gw_points": 44,
+      "total_points": 808,
+      "gw_points": 45,
       "past_seasons": [
         {
           "season_name": "2023/24",
@@ -9086,8 +9086,8 @@
       "entry_name": "Konartist United",
       "player_name": "Konark Jain",
       "overall_rank": 28,
-      "total_points": 762,
-      "gw_points": 10,
+      "total_points": 761,
+      "gw_points": 9,
       "past_seasons": [
         {
           "season_name": "2025/26",
@@ -9636,5 +9636,5 @@
       ]
     }
   },
-  "last_updated": "2026-12-20T14:14:51.769104+00:00"
+  "last_updated": "2026-12-20T14:57:54.766436+00:00"
 }
