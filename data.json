@@ -87,7 +87,7 @@
           811,
           874,
           943,
-          1008
+          943
         ]
       },
       {
@@ -1953,12 +1953,12 @@
         {
           "event": 16,
           "points": 65,
-          "total_points": 1008,
+          "total_points": 943,
           "rank": 719854,
           "rank_sort": 720320,
-          "overall_rank": 156951,
+          "overall_rank": 226316,
           "percentile_rank": 10,
-          "overall_rank_percentage": "1",
+          "overall_rank_percentage": "2",
           "bank": 0,
           "value": 1030,
           "event_transfers": 2,
@@ -9636,5 +9636,5 @@
       ]
     }
   },
-  "last_updated": "2026-12-20T07:50:17.136723+00:00"
+  "last_updated": "2026-12-20T08:52:06.792252+00:00"
 }
