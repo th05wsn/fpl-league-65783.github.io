@@ -273,7 +273,7 @@
           878,
           975,
           1050,
-          1056
+          1106
         ]
       },
       {
@@ -303,7 +303,7 @@
           878,
           964,
           1028,
-          1052
+          1101
         ]
       },
       {
@@ -363,7 +363,7 @@
           884,
           963,
           1008,
-          1021
+          1075
         ]
       },
       {
@@ -914,7 +914,7 @@
       "away_team_code": "LEE",
       "home_score": 0,
       "away_score": 5,
-      "finished": false,
+      "finished": true,
       "kickoff_time": "2026-12-29T19:30:00Z"
     },
     {
@@ -926,7 +926,7 @@
       "away_team_code": "BHA",
       "home_score": 1,
       "away_score": 1,
-      "finished": false,
+      "finished": true,
       "kickoff_time": "2026-12-29T19:30:00Z"
     },
     {
@@ -938,7 +938,7 @@
       "away_team_code": "MCI",
       "home_score": 0,
       "away_score": 0,
-      "finished": false,
+      "finished": true,
       "kickoff_time": "2026-12-29T20:15:00Z"
     },
     {
@@ -950,7 +950,7 @@
       "away_team_code": "BRE",
       "home_score": 1,
       "away_score": 3,
-      "finished": false,
+      "finished": true,
       "kickoff_time": "2026-12-30T19:30:00Z"
     },
     {
@@ -962,7 +962,7 @@
       "away_team_code": "BOU",
       "home_score": 0,
       "away_score": 2,
-      "finished": false,
+      "finished": true,
       "kickoff_time": "2026-12-30T19:30:00Z"
     },
     {
@@ -974,7 +974,7 @@
       "away_team_code": "ARS",
       "home_score": 1,
       "away_score": 2,
-      "finished": false,
+      "finished": true,
       "kickoff_time": "2026-12-30T19:30:00Z"
     },
     {
@@ -986,7 +986,7 @@
       "away_team_code": "SUN",
       "home_score": 2,
       "away_score": 0,
-      "finished": false,
+      "finished": true,
       "kickoff_time": "2026-12-30T19:30:00Z"
     },
     {
@@ -998,7 +998,7 @@
       "away_team_code": "NFO",
       "home_score": 2,
       "away_score": 2,
-      "finished": false,
+      "finished": true,
       "kickoff_time": "2026-12-30T19:30:00Z"
     },
     {
@@ -1010,7 +1010,7 @@
       "away_team_code": "LIV",
       "home_score": 2,
       "away_score": 5,
-      "finished": false,
+      "finished": true,
       "kickoff_time": "2026-12-30T20:15:00Z"
     },
     {
@@ -1022,7 +1022,7 @@
       "away_team_code": "CHE",
       "home_score": 0,
       "away_score": 4,
-      "finished": false,
+      "finished": true,
       "kickoff_time": "2026-12-30T20:15:00Z"
     }
   ],
@@ -4168,10 +4168,10 @@
         {
           "event": 18,
           "points": 56,
-          "total_points": 1056,
+          "total_points": 1106,
           "rank": 5047655,
           "rank_sort": 5059649,
-          "overall_rank": 1164786,
+          "overall_rank": 1111880,
           "percentile_rank": 45,
           "overall_rank_percentage": "10",
           "bank": 11,
@@ -4490,10 +4490,10 @@
         {
           "event": 18,
           "points": 73,
-          "total_points": 1052,
+          "total_points": 1101,
           "rank": 1433753,
           "rank_sort": 1465389,
-          "overall_rank": 1257207,
+          "overall_rank": 1215042,
           "percentile_rank": 15,
           "overall_rank_percentage": "11",
           "bank": 4,
@@ -5124,12 +5124,12 @@
         {
           "event": 18,
           "points": 67,
-          "total_points": 1021,
+          "total_points": 1075,
           "rank": 2477732,
           "rank_sort": 2480142,
-          "overall_rank": 2143772,
+          "overall_rank": 1860164,
           "percentile_rank": 25,
-          "overall_rank_percentage": "19",
+          "overall_rank_percentage": "16",
           "bank": 2,
           "value": 1010,
           "event_transfers": 2,
@@ -10614,5 +10614,5 @@
       ]
     }
   },
-  "last_updated": "2026-12-31T07:52:22.862742+00:00"
+  "last_updated": "2026-12-31T09:58:14.267254+00:00"
 }
