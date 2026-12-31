@@ -463,8 +463,8 @@
         "entry": 5328351,
         "entry_name": "Hotel? Thiago",
         "player_name": "James Sinfield",
-        "event_total": 58,
-        "total": 1056,
+        "event_total": 59,
+        "total": 1057,
         "gw_history": [
           52,
           145,
@@ -613,8 +613,8 @@
         "entry": 110291,
         "entry_name": "lads on toure",
         "player_name": "Keiran Nichols",
-        "event_total": 55,
-        "total": 1004,
+        "event_total": 56,
+        "total": 1005,
         "gw_history": [
           73,
           154,
@@ -733,8 +733,8 @@
         "entry": 3210958,
         "entry_name": "Make The Wirtz Decis",
         "player_name": "James Sutton",
-        "event_total": 59,
-        "total": 981,
+        "event_total": 60,
+        "total": 982,
         "gw_history": [
           46,
           115,
@@ -6129,8 +6129,8 @@
       "entry_name": "Hotel? Thiago",
       "player_name": "James Sinfield",
       "overall_rank": 16,
-      "total_points": 1056,
-      "gw_points": 58,
+      "total_points": 1057,
+      "gw_points": 59,
       "past_seasons": [
         {
           "season_name": "2019/20",
@@ -7748,8 +7748,8 @@
       "entry_name": "lads on toure",
       "player_name": "Keiran Nichols",
       "overall_rank": 21,
-      "total_points": 1004,
-      "gw_points": 55,
+      "total_points": 1005,
+      "gw_points": 56,
       "past_seasons": [
         {
           "season_name": "2025/26",
@@ -9032,8 +9032,8 @@
       "entry_name": "Make The Wirtz Decis",
       "player_name": "James Sutton",
       "overall_rank": 25,
-      "total_points": 981,
-      "gw_points": 59,
+      "total_points": 982,
+      "gw_points": 60,
       "past_seasons": [
         {
           "season_name": "2018/19",
@@ -10614,5 +10614,5 @@
       ]
     }
   },
-  "last_updated": "2026-12-31T00:57:26.315646+00:00"
+  "last_updated": "2026-12-31T02:01:44.796160+00:00"
 }
